@@ -1,0 +1,669 @@
+*{
+    font-family: "Poppins", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    padding: 0%;
+    margin: 0%;
+}
+.white-color{
+    color: white;
+}
+.navbar{
+    display: flex;
+    height: 86px;
+    border: 0.8px solid rgb(228, 222, 222);
+    position:fixed;
+    background-color: white;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    width: 178px;
+    height: 86px;
+    border-right: 0.8px solid rgb(221, 206, 206);
+}
+.location{
+    display: flex;
+    justify-content: center;
+    width: 320px;
+    height: 86px;
+}
+.status-time{
+    display: flex;
+    align-items: center;
+}
+.search{
+    display: flex;
+    align-items: center;
+}
+.search-box{
+    background-color: #f0eded;
+    display: flex;
+    align-items: center;
+    height: 46px;
+    width: 690.8px;
+    border-radius: 8px;
+}
+.icone{
+    display: flex;
+    justify-content: center;
+    padding-left: 10px;
+    position: static;
+}
+.search-text{
+    display: flex;
+    padding-left: 20px;
+}
+.login-option{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:86px;
+    width:162px;
+}
+.login-letter{
+    color: black;
+    text-decoration: none;
+}
+.shopping-cart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.shopping-cart-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 12px;
+    margin-right: 32px;
+    width: 112px;
+    height: 52px;
+    background-color: #f0eded;
+    border-radius: 12px;
+}
+.pancorner-poster{
+    display: flex;
+    width: 1280px;
+    height: 234.86px;
+    object-fit: fill;
+    
+}
+.banner-place{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+.poster-layer-part2{
+    width: 1280px;
+    height: 227px;
+    display: flex;
+    padding: 16px;
+    justify-self: center;
+    align-content: center;
+}
+.poster-image-1{
+    display: flex;
+    object-fit: fill;
+    height: 195px;
+    width: 335.4px;
+    margin-left: 18px;
+}
+.poster-image-2{
+    display: flex;
+    object-fit: fill;
+    height: 195px;
+    width: 335.4px;
+    margin-left: 18px;
+}
+.poster-image-3{
+    display: flex;
+    object-fit: fill;
+    height: 195px;
+    width: 335.4px;
+    margin-left: 18px;
+}
+.all-catagory-contanor{
+    height: 188.23px;
+    width: 1280px;
+    display: flex;
+    justify-self: center;
+    justify-items: flex-start;
+}
+.mideel-container{
+    height:188.23px;
+    width:128px;
+    display: flex;
+    object-fit: fill;
+}
+
+
+/* ***************************************************************************************************************************************** */
+
+/* headline of milk product code */
+
+.headline-milk1{
+    height:64px;
+    width:1280px;
+    display:flex;
+    justify-self:center;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:16px;
+    padding-right:16px ;
+}
+.headline-of-milk-poroduct{
+    display:flex;
+    align-self:center;
+}
+
+/* all subcontainers arrangment div */
+
+.milk-product-all-containers-div{
+    height: 306.2px;
+    width: 1280px;
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+
+}
+
+/* all arrangement of a subcontianer all info */
+
+.subcontainer-info{
+    height:130.6px;
+    width:179px;
+}
+.subcontainer-name{
+    height: 36px;
+    width: 155px;
+    justify-content: center;
+    padding-top:12px;
+    justify-self: center;
+}
+.subcontainer-contity{
+    height:26px;
+    width:155px;
+    padding-top:12px;
+    display: flex;
+    justify-self: center;
+    color:rgb(183, 171, 171);
+}
+.subcounter-money-add-mangement{
+    height: 32.6px;
+    width:155px;
+    display:flex;
+    justify-self: center;
+    justify-content: center;
+    align-content:center;
+    justify-content:space-between;
+}
+.add-button{
+    height: 32.6px;
+    width: 67.6px;
+    border-radius: 10px;
+    border: 2px solid green;
+    color: green;
+    font-size: smaller;
+}
+.milk-product-subcontainer{
+    height:272.6px;
+    width:179px;
+    border: 0.8px solid rgb(221, 206, 206);
+    border-radius: 10px;
+}
+.subcontainer-image{
+    height:140px;
+    width:140px;
+    object-fit:fill;
+    display:flex;
+    justify-self:center;
+}
+
+
+
+
+/* ***************************************************************************************************************************************** */
+
+
+/* headline of rolling-paper-tobacco product code */
+
+.headline-rolling-paper-tobacco-products{
+    height:64px;
+    width:1280px;
+    display:flex;
+    justify-self:center;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:16px;
+    padding-right:16px ;
+}
+.headline-of-rolling-paper-tobacco-products{
+    display:flex;
+    align-self:center;
+}
+
+/* all subcontainers arrangment div */
+
+.rolling-paper-tobacco-products-all-containers-div{
+    height: 306.2px;
+    width: 1280px;
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+
+}
+
+/* all arrangement of a subcontianer all info */
+
+.rolling-paper-tobacco-product-subcontainer{
+    height:272.6px;
+    width:179px;
+    border: 0.8px solid rgb(221, 206, 206);
+    border-radius: 10px;
+}
+.subcontainer-info{
+    height:130.6px;
+    width:179px;
+}
+.subcontainer-name{
+    height: 36px;
+    width: 155px;
+    justify-content: center;
+    padding-top:12px;
+    justify-self: center;
+}
+.subcontainer-contity{
+    height:26px;
+    width:155px;
+    padding-top:12px;
+    display: flex;
+    justify-self: center;
+    color:rgb(183, 171, 171);
+}
+.subcounter-money-add-mangement{
+    height: 32.6px;
+    width:155px;
+    display:flex;
+    justify-self: center;
+    justify-content: center;
+    align-content:center;
+    justify-content:space-between;
+}
+.add-button{
+    height: 32.6px;
+    width: 67.6px;
+    border-radius: 10px;
+    border: 2px solid green;
+    color: green;
+    font-size: smaller;
+}
+.subcontainer-image{
+    height:140px;
+    width:140px;
+    object-fit:fill;
+    display:flex;
+    justify-self:center;
+}
+
+
+/* ***************************************************************************************************************************************** */
+
+
+/* headline of Snacks-Munchies product code */
+
+.headline-Snacks-Munchies-products{
+    height:64px;
+    width:1280px;
+    display:flex;
+    justify-self:center;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:16px;
+    padding-right:16px ;
+}
+.headline-of-Snacks-Munchies-products{
+    display:flex;
+    align-self:center;
+}
+
+/* all subcontainers arrangment div */
+
+.Snacks-Munchies-products-all-containers-div{
+    height: 306.2px;
+    width: 1280px;
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+
+}
+
+/* all arrangement of a subcontianer all info */
+
+.Snacks-Munchies-product-subcontainer{
+    height:272.6px;
+    width:179px;
+    border: 0.8px solid rgb(221, 206, 206);
+    border-radius: 10px;
+}
+.subcontainer-info{
+    height:130.6px;
+    width:179px;
+}
+.subcontainer-name{
+    height: 36px;
+    width: 155px;
+    justify-content: center;
+    padding-top:12px;
+    justify-self: center;
+}
+.subcontainer-contity{
+    height:26px;
+    width:155px;
+    padding-top:12px;
+    display: flex;
+    justify-self: center;
+    color:rgb(183, 171, 171);
+}
+.subcounter-money-add-mangement{
+    height: 32.6px;
+    width:155px;
+    display:flex;
+    justify-self: center;
+    justify-content: center;
+    align-content:center;
+    justify-content:space-between;
+}
+.add-button{
+    height: 32.6px;
+    width: 67.6px;
+    border-radius: 10px;
+    border: 2px solid green;
+    color: green;
+    font-size: smaller;
+}
+.subcontainer-image{
+    height:140px;
+    width:140px;
+    object-fit:fill;
+    display:flex;
+    justify-self:center;
+}
+
+
+
+/* ***************************************************************************************************************************************** */
+
+
+/* headline of Snacks-Munchies product code */
+
+.headline-Hookah-products{
+    height:64px;
+    width:1280px;
+    display:flex;
+    justify-self:center;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:16px;
+    padding-right:16px ;
+}
+.headline-of-Hookah-products{
+    display:flex;
+    align-self:center;
+}
+
+/* all subcontainers arrangment div */
+
+.Hookah-products-all-containers-div{
+    height: 306.2px;
+    width: 1280px;
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+
+}
+
+/* all arrangement of a subcontianer all info */
+
+.Hookah-product-subcontainer{
+    height:272.6px;
+    width:179px;
+    border: 0.8px solid rgb(221, 206, 206);
+    border-radius: 10px;
+}
+.subcontainer-info{
+    height:130.6px;
+    width:179px;
+}
+.subcontainer-name{
+    height: 36px;
+    width: 155px;
+    justify-content: center;
+    padding-top:12px;
+    justify-self: center;
+}
+.subcontainer-contity{
+    height:26px;
+    width:155px;
+    padding-top:12px;
+    display: flex;
+    justify-self: center;
+    color:rgb(183, 171, 171);
+}
+.subcounter-money-add-mangement{
+    height: 32.6px;
+    width:155px;
+    display:flex;
+    justify-self: center;
+    justify-content: center;
+    align-content:center;
+    justify-content:space-between;
+}
+.add-button{
+    height: 32.6px;
+    width: 67.6px;
+    border-radius: 10px;
+    border: 2px solid green;
+    color: green;
+    font-size: smaller;
+}
+.subcontainer-image{
+    height:140px;
+    width:140px;
+    object-fit:fill;
+    display:flex;
+    justify-self:center;
+}
+
+
+/* ***************************************************************************************************************************************** */
+
+
+/* headline of Snacks-Munchies product code */
+
+.headline-Mouthfresheners-products{
+    height:64px;
+    width:1280px;
+    display:flex;
+    justify-self:center;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:16px;
+    padding-right:16px ;
+}
+.headline-of-Hookah-products{
+    display:flex;
+    align-self:center;
+}
+
+/* all subcontainers arrangment div */
+
+.Mouthfresheners-products-all-containers-div{
+    height: 306.2px;
+    width: 1280px;
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+
+}
+
+/* all arrangement of a subcontianer all info */
+
+.Mouthfresheners-product-subcontainer{
+    height:272.6px;
+    width:179px;
+    border: 0.8px solid rgb(221, 206, 206);
+    border-radius: 10px;
+}
+.subcontainer-info{
+    height:130.6px;
+    width:179px;
+}
+.subcontainer-name{
+    height: 36px;
+    width: 155px;
+    justify-content: center;
+    padding-top:12px;
+    justify-self: center;
+}
+.subcontainer-contity{
+    height:26px;
+    width:155px;
+    padding-top:12px;
+    display: flex;
+    justify-self: center;
+    color:rgb(183, 171, 171);
+}
+.subcounter-money-add-mangement{
+    height: 32.6px;
+    width:155px;
+    display:flex;
+    justify-self: center;
+    justify-content: center;
+    align-content:center;
+    justify-content:space-between;
+}
+.add-button{
+    height: 32.6px;
+    width: 67.6px;
+    border-radius: 10px;
+    border: 2px solid green;
+    color: green;
+    font-size: smaller;
+}
+.subcontainer-image{
+    height:140px;
+    width:140px;
+    object-fit:fill;
+    display:flex;
+    justify-self:center;
+}
+
+
+
+
+/* ***************************************************************************************************************************************** */
+
+
+/* headline of Candies&Gums product code */
+
+.headline-CandiesGums-products{
+    height:64px;
+    width:1280px;
+    display:flex;
+    justify-self:center;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:16px;
+    padding-right:16px ;
+}
+.headline-of-CandiesGums-products{
+    display:flex;
+    align-self:center;
+}
+
+/* all subcontainers arrangment div */
+
+.CandiesGums-products-all-containers-div{
+    height: 306.2px;
+    width: 1280px;
+    display: flex;
+    justify-self: center;
+    justify-content: space-between;
+
+}
+
+/* all arrangement of a subcontianer all info */
+
+.CandiesGums-product-subcontainer{
+    height:272.6px;
+    width:179px;
+    border: 0.8px solid rgb(221, 206, 206);
+    border-radius: 10px;
+}
+.subcontainer-info{
+    height:130.6px;
+    width:179px;
+}
+.subcontainer-name{
+    height: 36px;
+    width: 155px;
+    justify-content: center;
+    padding-top:12px;
+    justify-self: center;
+}
+.subcontainer-contity{
+    height:26px;
+    width:155px;
+    padding-top:12px;
+    display: flex;
+    justify-self: center;
+    color:rgb(183, 171, 171);
+}
+.subcounter-money-add-mangement{
+    height: 32.6px;
+    width:155px;
+    display:flex;
+    justify-self: center;
+    justify-content: center;
+    align-content:center;
+    justify-content:space-between;
+}
+.add-button{
+    height: 32.6px;
+    width: 67.6px;
+    border-radius: 10px;
+    border: 2px solid green;
+    color: green;
+    font-size: smaller;
+}
+.subcontainer-image{
+    height:140px;
+    width:140px;
+    object-fit:fill;
+    display:flex;
+    justify-self:center;
+}
+
+/* footer starts from hear */
+
+.social-media-promotion{
+    height: 80.1px;
+    width: 1015.2px;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    background-color: #F0EDED;
+}
+.company-starting-mark{
+    display: flex;
+    align-items: center;
+    justify-self:center;
+    width: 338.4px;
+    height: 48.1px;
+
+}
+
+.newdivvv{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}
